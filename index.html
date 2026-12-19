@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vedika Sarote | Portfolio</title>
+  <meta name="description" content="Personal portfolio of Vedika Sarote, First-Year B.Tech CSE student at Indira University.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER / NAVIGATION ===== -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <!-- LOGO PLACEHOLDER: replace with <img src="images/logo.png" alt="Logo"> -->
+      <a href="#home" class="logo" aria-label="Home">
+        <span class="logo-box">LOGO<img src="images/logo.png" alt="Logo" onerror="this.remove()"></span>
+        <span class="logo-text">Vedika Sarote</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle menu">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certifications">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ===== HOME ===== -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="hello">Hello, I am</p>
+          <h1>Vedika Sarote</h1>
+          <p class="role">First-Year B.Tech CSE student</p>
+          <p class="lead">I am a tech passionate person with hobbies in sports.</p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="#projects">View my project</a>
+            <a class="btn btn-outline" href="#contact">Contact me</a>
+          </div>
+        </div>
+
+        <div class="photo-placeholder">
+          <img src="Vedika.jpeg" alt="Profile photo of Vedika Sarote" class="profile-img" onerror="this.remove()">
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ME ===== -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About Me</h2>
+        <div class="about-grid">
+          <p>
+            I am Vedika Sarote, a first-year B.Tech Computer Science and Engineering student
+            in Semester I at Indira University. I am a tech passionate person with hobbies in sports.
+          </p>
+          <dl class="facts">
+            <div><dt>Name</dt><dd>Vedika Sarote</dd></div>
+            <div><dt>Course</dt><dd>B.Tech CSE (First Year)</dd></div>
+            <div><dt>Semester</dt><dd>Semester I</dd></div>
+            <div><dt>University</dt><dd>Indira University</dd></div>
+            <div><dt>Hobbies</dt><dd>Sports</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills" class="section alt">
+      <div class="container">
+        <h2>Skills</h2>
+        <ul class="skill-list">
+          <li class="skill">C Programming</li>
+          <li class="skill">Generative AI</li>
+          <li class="skill">Digital Productivity Tools</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <h2>Projects</h2>
+        <article class="project">
+          <div class="poster-placeholder">
+            <img src="Poster.png" alt="Poster for the Personalized Task Management project" class="poster-img" onerror="this.remove()">
+            <span class="placeholder-label">Project poster<br><small>Add Poster.png here</small></span>
+          </div>
+          <div class="project-info">
+            <h3>Personalized Task Management to Increase Productivity</h3>
+            <p class="tag">Assigned mini-project</p>
+            <p>
+              My app will highlight the priorities a student should give on a daily basis,
+              which will help me to focus on my learning.
+            </p>
+
+            <div class="video-placeholder">
+              <video controls src="phishing_game_promo.mp4" class="project-video"></video>
+            </div>
+            <a class="btn btn-outline" href="https://github.com/sarotevedika23" target="_blank" rel="noopener">View GitHub profile</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== CERTIFICATIONS ===== -->
+    <section id="certifications" class="section alt">
+      <div class="container">
+        <h2>Certifications</h2>
+        <div class="empty">
+          <p>No certifications added yet.</p>
+        </div>
+        <!-- EXAMPLE (remove the comment markers and edit when you have a real certificate):
+        <div class="cert">
+          <h3>Certificate name</h3>
+          <p>Issuing organisation, year</p>
+        </div>
+        -->
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div>
+          <h2>Contact</h2>
+          <p>Find me online:</p>
+          <ul class="links">
+            <li><a href="https://github.com/sarotevedika23" target="_blank" rel="noopener">GitHub: sarotevedika23</a></li>
+            <li><a href="https://www.linkedin.com/in/vedika-sarote-ab4801455/" target="_blank" rel="noopener">LinkedIn: Vedika Sarote</a></li>
+          </ul>
+        </div>
+
+        <form id="contactForm" class="form" method="post" action="https://script.google.com/macros/s/AKfycbwGg8BgNzsK9PTaGzGpSYLac16ZR-wxzeLQPBUkNPiniOU_0vcBwKKEzSuyAlV2CqcD7Q/exec">
+          <p class="demo-banner" role="note">
+            Your details will be stored privately and used to reply to your message.
+            Do not submit sensitive information.
+          </p>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required maxlength="100" autocomplete="name">
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required maxlength="254" autocomplete="email">
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required maxlength="2000"></textarea>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Vedika Sarote. B.Tech CSE, Indira University.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
